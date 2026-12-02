@@ -15,7 +15,7 @@ Every day, GitHub Actions downloads the latest Bing daily wallpaper (4K UHD, fal
 
 | | | | |
 |---|---|---|---|
-| [![2026-12-01](thumbs/20261201_%E7%93%A6%E8%8E%B1%E5%A1%94%E7%9A%84%E9%BB%8E%E6%98%8E.jpg)](pics/2026-12/20261201_%E7%93%A6%E8%8E%B1%E5%A1%94%E7%9A%84%E9%BB%8E%E6%98%8E.jpg)<br>2026-12-01 [download 4k](https://github.com/elvisl8/bing-wallpaper/raw/refs/heads/main/pics/2026-12/20261201_%E7%93%A6%E8%8E%B1%E5%A1%94%E7%9A%84%E9%BB%8E%E6%98%8E.jpg) |  |  |  |
+| [![2026-12-02](thumbs/20261202_%E6%89%8E%E6%A0%B9%E5%8E%86%E5%8F%B2.jpg)](pics/2026-12/20261202_%E6%89%8E%E6%A0%B9%E5%8E%86%E5%8F%B2.jpg)<br>2026-12-02 [download 4k](https://github.com/elvisl8/bing-wallpaper/raw/refs/heads/main/pics/2026-12/20261202_%E6%89%8E%E6%A0%B9%E5%8E%86%E5%8F%B2.jpg) | [![2026-12-01](thumbs/20261201_%E7%93%A6%E8%8E%B1%E5%A1%94%E7%9A%84%E9%BB%8E%E6%98%8E.jpg)](pics/2026-12/20261201_%E7%93%A6%E8%8E%B1%E5%A1%94%E7%9A%84%E9%BB%8E%E6%98%8E.jpg)<br>2026-12-01 [download 4k](https://github.com/elvisl8/bing-wallpaper/raw/refs/heads/main/pics/2026-12/20261201_%E7%93%A6%E8%8E%B1%E5%A1%94%E7%9A%84%E9%BB%8E%E6%98%8E.jpg) |  |  |
 
 <details>
 <summary>November 2026 · 26 images (click to expand)</summary>
